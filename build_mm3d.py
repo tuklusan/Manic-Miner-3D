@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build Manic Miner 3D (RC6) from your copy of the original game.
+"""Build Manic Miner 3D from your copy of the original game.
+(C) 2026 SANYALnet Labs.
 
 Run either command:
   python build_mm3d.py ManicMiner.tzx.zip
-  python build_mm3d.py ManicMiner.tzx
+  python build_mm3d.py "Manic Miner.tzx"
 
 The original ZIP is available here:
 https://worldofspectrum.net/pub/sinclair/games/m/ManicMiner.tzx.zip
@@ -17,8 +18,6 @@ all four required memory ranges match. The file name and whole-file hash
 are not used to decide whether the tape is compatible.
 
 Output: Manic-Miner-3D-48K.tzx. No extra Python packages needed.
-Private copy for now; permission to share some of the music and artwork
-still needs to be confirmed.
 """
 import argparse
 import base64
